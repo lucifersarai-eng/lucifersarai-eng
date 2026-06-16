@@ -23,7 +23,7 @@ SQL · Databricks · Python · Power BI · ETL/ELT · Data Modeling
 
 | | |
 |---|---|
-| ☕ Years in finance | 8+ |
+| ☕ Years in finance | 9 |
 | 📈 Portfolio CAGR | +20% |
 | 🎓 Students in production data | 100k+ |
 | 🌍 Languages spoken | PT · EN · DE · ES |
